@@ -1,0 +1,86 @@
+################################################################################
+# Delphi / RAD Studio project .gitignore
+# Keeps your repo clean: ignore compiled files, IDE caches, build dirs, etc.
+################################################################################
+
+# Build output directories
+Win32/
+Win64/
+OSX32/
+OSX64/
+iOSDevice32/
+iOSDevice64/
+Android/
+Android64/
+
+# Compiled binaries and intermediate files
+*.exe
+*.dll
+*.bpl
+*.dcp
+*.dcu
+*.dcpil
+*.bpi
+*.obj
+*.map
+*.tds
+*.res
+*.rsm
+*.apk
+*.aab
+*.app
+*.ipa
+*.zip
+
+# IDE-generated metadata and caches
+*.local
+*.identcache
+*.tvsconfig
+*.dsk
+*.stat
+*.otares
+*.tvsconfig
+
+# Autosave / history / backups
+__history/
+__recovery/
+*.~*
+*.bak
+*.tmp
+*.old
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Test data or dumps
+*.json.dump
+*.txt.dump
+
+# Misc
+Thumbs.db
+Desktop.ini
+
+################################################################################
+# Optional: allow specific resource/source files if they match ignored patterns
+################################################################################
+
+# Always keep your project and source
+!*.dpr
+!*.dproj
+!*.pas
+!*.dfm
+!*.fmx
+!*.rc
+!*.resx
+!*.json
+!*.ini
+!*.md
+!LICENSE*
+!README*
+
+################################################################################
+# End of file
+################################################################################
